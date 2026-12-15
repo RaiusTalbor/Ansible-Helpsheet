@@ -10,7 +10,21 @@
 
 - Muss explizit in jeder Role eingebunden werden (wird nicht vererbt)
 - Aufruf über 
-    - Keyword: ![alt text](Images/roles.png)
+    - Keyword:
+        ```YAML
+        ---
+        - name: Start Nutanix Foundation
+          hosts: localhost
+          gather_facts: false
+          collections:
+            - nutanix.ncp
+          roles:
+            - ipmi_config
+            - image_upload
+            - image_nodes
+            - change_settings
+        ```
+
     - Oder jedes Mal davor schreiben: nutanix.ncp.vms
 
 - Benutzung siehe Doku in Ansible Galaxy

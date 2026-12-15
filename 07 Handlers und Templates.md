@@ -1,6 +1,28 @@
 # Handlers und Templates
 
-![alt text](Images/Ordnersystem.png)
+```log
+.
+├── ansible.cfg
+├── inventory
+├── main.yml
+├── roles
+│   ├── change_settings
+│   │   └── tasks
+│   │       └── main.yml
+│   ├── image_nodes
+│   │   └── tasks
+│   │       └── main.yml
+│   ├── change_upload
+│   │   └── tasks
+│   │       └── main.yml
+│   └── ipmi_config
+│       └── tasks
+│           └── main.yml
+└── vars
+    └── vars
+
+12 directories, 9 files
+```
 
 ## Handler:
 - Zustandsänderung und Handlung erforderlich (meist Neustart Service)

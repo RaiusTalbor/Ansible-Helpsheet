@@ -1,6 +1,16 @@
 # Inventory-List
+```YAML
+[production]
+10.10.150.11
+10.10.150.12
 
-![alt text](Images/inventory.png)
+[office]
+10.10.151.21
+10.10.151.22
+
+[server]
+server.exampl.com
+```
 
 - Meist "hosts" oder "inventory" als INI-Datei
     - YAML möglich

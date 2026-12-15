@@ -1,8 +1,8 @@
 # Playbook, Plays, Tasks
 
-![alt text](Images/Playbook.png)
+![Playbook Structure](Images/Playbook.png)
 
-![alt text](Images/PlaybookCode.png)
+![Playbook Structure in Code](Images/PlaybookCode.png)
 
 - Start mit drei Minus ---
 - Playbook aus n Plays
@@ -19,4 +19,17 @@
     - Für exakt einen Zweck
 - Main-YAML in Root-Verzeichnis ist Playbook, welches aufgerufen werden muss
 
-![alt text](Images/roles.png)
+
+```YAML
+---
+- name: Start Nutanix Foundation
+  hosts: localhost
+  gather_facts: false
+  collections:
+    - nutanix.ncp
+  roles:
+    - ipmi_config
+    - image_upload
+    - image_nodes
+    - change_settings
+```

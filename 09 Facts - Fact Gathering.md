@@ -1,6 +1,6 @@
 # Facts & Fact Gathering
 
-- https://spacelift.io/blog/ansible-facts
+- [Spacelift.io Anible Facts](https://spacelift.io/blog/ansible-facts)
 - Informationen über Managed Node
 - z.B.:
     - OS-Typ und Version
@@ -10,6 +10,13 @@
     - Systemarchitektur und Kernelversionen
 - Bevor task
 - Immer, es sei denn, es wurde explizit abgeschalten wie hier
-    - ![alt text](Images/var.png)
+    ```YAML
+    ---
+    - name: Start Nutanix Foundation
+      hosts: localhost
+      gather_facts: false
+      vars:
+        sourcepath: /nutanix/configuration/project1
+    ```
 
 - Wie: s. Link für Beispiele
