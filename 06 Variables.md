@@ -1,6 +1,6 @@
-# Variablen
+# Variables
 
-## Variablen in Plays
+## Variables in Plays
 
 ```YAML
 ---
@@ -11,12 +11,13 @@
     sourcepath: /nutanix/configuration/project1
 ```
 
-- Variablen unter vars wie oben
-- Aufruf: ``{{ <Variablenname> }}`` 
-    - Leerzeichen wichtig!
+- variables under ``vars`` like example above
+- Aufruf: ``{{ <var> }}`` 
+> [!WARNING]
+> Spaces are important
 
-## Variablendateien
-- Für Versionsverwaltung wie Github (gitignore sensible Daten ausgeklammert)
+## Var-files
+- for versioncontrol like Github (gitignore will exclude sensible data)
 
 ```log
 .
@@ -42,25 +43,25 @@
 12 directories, 9 files
 ```
 
-- Unter Ordner "vars" Datei "vars
-- Datei:
+- saved under "``vars``" file "``vars``"
+- file:
     ```YAML
     ---
     sourcepath: /nutanix/configuration/project1
     sourcepath2: /nutanix/configuration/project2
     ```
-- Drei Minus Start, dann Variablen
-- Aufruf wie normale Variablen
+- starts with 3 minus, after that variables like in example above
+- usage like normal vars
 
 ## Host-/Groupvariables
-- Für einzelne Hosts oder Groups gültig
-    - Bsp: Variable "pfad" ist für jede Gruppe anders definiert
-    - Var muss überall definiert sein, wo aufgerufen wird
-        - Bsp: für Gruppen "office" und "remoteservers" Variable "pfad" muss definiert
-        - Wenn für eins nicht definiert --> Fehler
-    - Kann selbst unterscheiden, wo richtige Variable steht --> kein anderer Aufruf nötig
-- Beide sehr ähnlich, Host nur für einzelne Managed Nodes, Group für Gruppen
-- In extra Ordner, Unterordner stellen dann die entsprechenden Gruppen dar
+- vars only for specific hosts or groups
+    - e.g.: var "``path``" is defined for every group of hosts in a different way
+    - var has to be defined whereever the var is called
+        - e.g.: for groups "office" and "remoteservers" var "``path``" has to be defined
+        - if one var is undefined for a host --> error
+    - Ansible can decide by itself which correct var file is needed --> no other usage for vars
+- both are almost the same, host only for specific Managed Nodes, Group für group of hosts
+- in a dedicated directory, subdirectories represents the host / group
   
     ```log
     .
@@ -88,24 +89,21 @@
         └── ipmi_config
             └── tasks
                 └── main.yml
-
-
-    16 directories, 11 files
     ```
 
-## Listen
+## Lists
 ```YAML
 ---
 sourcepath:
   - /nutanix/configuration/project1
   - /nutanix/configuration/project2
 ```
-- Aufruf: ``{{ <Variablenname>[<Nummer des Wertes>] }}``
-- Über Schleifen iterierbar
+- usage: ``{{ <Variablenname>[<Nummer des Wertes>] }}``
+- iterable via loops
     
 ## Dictionaries
-- Zuordnung Stichwort zu n Datenpaaren
-- Beispiel: 
+- assigns keyword to n data values
+- example: 
     ```YAML
     ---
     sourcepath:
@@ -113,10 +111,10 @@ sourcepath:
     source2: /nutanix/configuration/project2
     ```
     - Source1 und source2 zu sourcepath
-- Aufruf: 
+- usage: 
     -  ``{{ sourcepath.source1 }} ``
-    - Empfohlen wegen möglicher Konflikte mit Python-Modulen: ``{{sourcepath[’source1’] }}``
-- Beliebig weit verschachtelbar
-- Zum Gruppieren von vars, leserlicher
-- Leicht erweiterbar
-- Über Schleifen iterierbar
+    - recommended because of specific Python modules: ``{{sourcepath[’source1’] }}``
+- nestable at any lenght (german: beliebig verschachtelbar)
+- for grouping vars, better readability
+- easier scalable
+- iterable via loops

@@ -12,13 +12,16 @@
 server.example.com
 ```
 
-- Meist "``hosts``" oder "``inventory``" als INI-Datei
-    - YAML möglich
-- IP-Adressen oder DNS-auflösbare FQDNs
-- Gruppierungen (in Bild grün) für bessere Ansprache
-    - Metagroups (weitere Untergruppen) möglich
-    - Group "``all``": spricht alle Hosts an
-    - Group "``ungrouped``": spricht alle nicht gruppierten Hosts an
-- Benennung: möglichst keine Sonderzeichen
-- Verifizierung der Inventory-List: ```ansible-inventory -i <inventory-list> –list```
-- Erreichbarkeit der Managed Nodes prüfen: ```ansible <Gruppe/Host> -m ping -i <inventory-list>```
+- in general "``hosts``" or "``inventory``" as INI-file
+    - YAML possible too
+- IP-addresses or DNS-resolvable FQDNs
+- groups (inside []) for better management (not every server at once, you can connect to group)
+    - Metagroups (more subgroups) possible
+    - Group "``all``": refers to all reachable hosts
+    - Group "``ungrouped``": refers to all ungrouped hosts
+  
+> [!NOTE]
+> no special characters allowed
+> 
+- verification of Inventory-List: ```ansible-inventory -i <inventory-list> –list```
+- test, if host is reachable: ```ansible <Gruppe/Host> -m ping -i <inventory-list>```

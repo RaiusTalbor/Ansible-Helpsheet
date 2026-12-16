@@ -1,11 +1,12 @@
-# Allgemein
+# General
 
 - via CLI
-- deklarativ über YAML-Datei
-- push-based (Controller stößt Hosts an und lässt sie aktualisieren), aber auch pull-based möglich
-- Verbindung über SSH mit Managed Nodes
-    - durch Collections auch über API möglich
-- Ordnersystem:
+- declaritive via YAML-file
+- push-based (Controller to host and message them to update their states as in ansible files configured)
+  - pull-based possible (hosts look up for new files)
+- connection to Managed Nodes via SSH
+    - with Collections via API possible
+- general directory of a playbook:
 
    ```log
     .
@@ -27,9 +28,7 @@
     │           └── main.yml
     └── vars
         └── vars
-
-    12 directories, 9 files
     ```
 
-- Doku: [Ansible Docs](https://docs.ansible.com/projects/ansible/latest/getting_started/index.html)
-- Weitere Guides: [Computing for Geeks Ansible Guide](https://computingforgeeks.com/ansible-automation-guide/)
+- documentation: [Ansible Docs](https://docs.ansible.com/projects/ansible/latest/getting_started/index.html)
+- more Guides: [Computing for Geeks Ansible Guide](https://computingforgeeks.com/ansible-automation-guide/)

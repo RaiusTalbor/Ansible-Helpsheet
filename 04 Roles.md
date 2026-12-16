@@ -1,7 +1,7 @@
 # Roles
 
-- Ausgelagerte Tasks (in etwa wie Funktionen)
-- Aufruf aus Main:
+- outsourced Tasks (like functions in programming languages)
+- call from Main:
 
 ```YAML
 ---
@@ -17,10 +17,10 @@
     - change_settings
 ```
 
-- Beinhalten nur Tasks, keine Plays (keine Verknüpfung zu Managed Nodes)
-- In einer Role mehrere Tasks möglich
-- Müssen an bestimmter Stelle abgespeichert werden wegen Einstiegspunkt:
-
+- includes only Tasks, no Plays (no link to Managed Nodes)
+- in one role multiple tasks possible
+- has to be saved on specific place in directory because of entry point:
+- example with multiple roles:
 ```log
 .
 ├── ansible.cfg
@@ -41,8 +41,6 @@
 │           └── main.yml
 └── vars
     └── vars
-
-12 directories, 9 files
 ```
 
-- Einstiegspunkt in Rolesordner in tasks sind immer "main.yml"
+- entry point in directory of roles, in tasks the files are named "main.yml" with no exclusion

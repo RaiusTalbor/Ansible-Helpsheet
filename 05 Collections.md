@@ -1,15 +1,15 @@
 # Collections
 
-- eigene Playbooks, Roles, Plugins oder Module
-- Enorm viele für verschiedene Schnittstellen möglich (u.a. Aruba, Azure, Nutanix, …)
-- Über Github möglich, meist aber über [Ansible Galaxy](https://galaxy.ansible.com/ui/)
+- own Playbooks, Roles, Plugins or Modules
+- many many many for different connections / APIs / providers (u.a. Aruba, Azure, Nutanix, ...)
+- via Github possible, in general [Ansible Galaxy](https://galaxy.ansible.com/ui/)
 
-- Download notwendig:
-    - Ansible Doku für weitere Wege oder Befehl:
+- Download required:
+    - Ansible Documentation for other ways or commands:
     - ``ansible-galaxy collection install <collection>``
 
-- Muss explizit in jeder Role eingebunden werden (wird nicht vererbt)
-- Aufruf über 
+- must be explicit embedded in every role (won't be inherited)
+- call with 
     - Keyword:
         ```YAML
         ---
@@ -25,6 +25,6 @@
             - change_settings
         ```
 
-    - Oder jedes Mal davor schreiben: `nutanix.ncp.vms`
+    - or write in front of command: `nutanix.ncp.vms`
 
-- Benutzung siehe Doku in Ansible Galaxy
+- Usage described in documentation of collection found in Ansible Galaxy

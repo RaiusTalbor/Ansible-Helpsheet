@@ -1,4 +1,4 @@
-# Weitere YAML-Syntax
+# Further YAML-Syntax
 
 ## Messages in output
 
@@ -9,7 +9,6 @@
 ... prints message in output
 
 ## Register Output
-- Schon mal bei Projekt verwendet
 
 ```YAML
 - name: Check disk space
@@ -20,9 +19,10 @@
     debug:
     msg: "{{ disk_output.stdout_lines[0] }}"
 ```
-	
+... collects information and pass it to next task
+
 ## Loop
-- Über eine Liste iterieren:
+- iterate via loop:
 
 ```YAML
 - name: Install monitoring tools
@@ -36,7 +36,7 @@
     - tcpdump
 ```
 	
-- Mit Index iterieren:
+- iterate with index:
 
 ```YAML
 - name: Create numbered config files
@@ -48,7 +48,7 @@
     index_var: idx
 ```
 	
-## Verzweigung
+## if-statements
 
 ```YAML
 - name: Install EPEL on RHEL family
@@ -68,7 +68,7 @@
 ## Lookup Plugins
 
 ### Commands
-zieht sich Daten von externen Quellen und verarbeitet sie ggf. weiter
+- collect data from external sources and use it when needed
 
 ``{{ lookup('<lookup>', '<arg>') }}`` ... data from external source and forward it as message in output
 
@@ -105,4 +105,5 @@ ok: [managed-rocky] => (item=https) => { "msg": "https=443" }
 ok: [managed-rocky] => (item=ssh) => { "msg": "ssh=22" }
 ```
 
-Der `dict`-Lookup ist besonders praktisch, um über Port-Maps, Service-Konfigurationen oder beliebige Key/Value-Strukturen zu iterieren, ohne sie vorher in eine Liste umzuwandeln.
+- dict lookup espacially good for iterations over port-maps, service-configuration or Key/Value-structure
+  - no convertion into lists nescessary
