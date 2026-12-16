@@ -1,6 +1,6 @@
 # Allgemein
 
-- CLI
+- via CLI
 - deklarativ über YAML-Datei
 - push-based (Controller stößt Hosts an und lässt sie aktualisieren), aber auch pull-based möglich
 - Verbindung über SSH mit Managed Nodes

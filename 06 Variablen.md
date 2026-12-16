@@ -61,6 +61,7 @@
     - Kann selbst unterscheiden, wo richtige Variable steht --> kein anderer Aufruf nötig
 - Beide sehr ähnlich, Host nur für einzelne Managed Nodes, Group für Gruppen
 - In extra Ordner, Unterordner stellen dann die entsprechenden Gruppen dar
+  
     ```log
     .
     ├── ansible.cfg

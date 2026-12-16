@@ -19,7 +19,6 @@
     - Für exakt einen Zweck
 - Main-YAML in Root-Verzeichnis ist Playbook, welches aufgerufen werden muss
 
-
 ```YAML
 ---
 - name: Start Nutanix Foundation

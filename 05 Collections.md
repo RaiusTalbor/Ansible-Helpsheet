@@ -2,7 +2,7 @@
 
 - eigene Playbooks, Roles, Plugins oder Module
 - Enorm viele für verschiedene Schnittstellen möglich (u.a. Aruba, Azure, Nutanix, …)
-- Über Github möglich, meist aber über Ansible Galaxy: https://galaxy.ansible.com/ui/
+- Über Github möglich, meist aber über [Ansible Galaxy](https://galaxy.ansible.com/ui/)
 
 - Download notwendig:
     - Ansible Doku für weitere Wege oder Befehl:
@@ -25,6 +25,6 @@
             - change_settings
         ```
 
-    - Oder jedes Mal davor schreiben: nutanix.ncp.vms
+    - Oder jedes Mal davor schreiben: `nutanix.ncp.vms`
 
 - Benutzung siehe Doku in Ansible Galaxy
