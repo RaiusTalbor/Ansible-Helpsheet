@@ -1,11 +1,11 @@
 # Facts & Fact Gathering
 
-- information of Managed Node
+- information of managed node
 - e.g.:
     - OS-type and version
-    - Hardware specification, e.g. disks, CPU, RAM, …
+    - hardware specification, e.g. disks, CPU, RAM, …
     - network configuration, e.g. IP, Interfaces, …
-    - installed Software and package versions
+    - installed software and package versions
     - system architecture and kernel information
 - collected before task
 - always collected, if not needed:

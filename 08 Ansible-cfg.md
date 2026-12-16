@@ -4,21 +4,21 @@
 
 - change default behavior of Ansible (more information in [Ansible Docs](https://docs.ansible.com/projects/ansible/latest/reference_appendices/config.html))
   
-- save directory of Playbook:
-    - Root-directory of Playbook (default, for every Playbook specific)
-    - global on Controller:
+- save directory of playbook:
+    - root directory of playbook (default, for every playbook specific)
+    - global on controller:
         - path in environment variable
         - in ``~/.ansible.cfg``
         - in ``/etc/ansible/ansible.cfg``
 
-- in general for Inventory-List
+- in general for inventory list
   - no verification neded anymore
-  - testing if other Controller can find Managed Nodes
+  - testing if other controller can find managed nodes
     ```YAML
     [defaults]
     inventory = ./inventory
     ```
-- or for collections (default installation and so on --> see section Collections)
+- or for collections (default installation and so on --> see section collections)
 
 ## Advanced Configuration
 - default settings are configured for every host in every case --> not needed in every case

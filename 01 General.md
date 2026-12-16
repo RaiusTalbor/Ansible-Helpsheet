@@ -2,10 +2,10 @@
 
 - via CLI
 - declaritive via YAML-file
-- push-based (Controller to host and message them to update their states as in ansible files configured)
+- push-based (controller to host and message them to update their states as in ansible files configured)
   - pull-based possible (hosts look up for new files)
-- connection to Managed Nodes via SSH
-    - with Collections via API possible
+- connection to managed nodes via SSH
+    - with collections via API possible
 - general directory of a playbook:
 
    ```log

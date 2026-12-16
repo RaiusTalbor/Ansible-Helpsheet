@@ -28,17 +28,17 @@
 ``dump ``   
 ``view``    
     
-- Quick version check to confirm your install: ``ansible --version``
-- List every installed collection and its version: ``ansible-galaxy collection list``
+- quick version check to confirm your install: ``ansible --version``
+- list every installed collection and its version: ``ansible-galaxy collection list``
 
 ## Ad-hoc
-commands that will be executed now
+- commands that will be executed now
     
 ``ansible <host> -m <module> -a "<args>"`` ... run ad-hoc commands against host    
 ``-m`` ... module    
 ``-a`` ... arguments    
 ``-i`` ... specify inventory (e.g. ``-i inventory.ini``)    
-``-b`` ... become, for root-permissions    
+``-b`` ... become, for root permissions    
 
 ``ping`` ... connectivity check (SSH + Python)    
 
@@ -65,11 +65,11 @@ commands that will be executed now
 --> e.g. ``ansible all -m user -a "name=deploy state=present" -b``    
 
 ### Examples
-- Check uptime across all managed hosts: ``ansible all -m shell -a "uptime"``
-- Gather memory facts from a specific host group: ``ansible rocky_nodes -m setup -a "filter=ansible_memory_mb"``
-- Push a file to all hosts, then clean it up: ``ansible all -m copy -a "content='hello from ansible\n' dest=/tmp/ansible-test.txt mode=0644"``
-- Confirm the file landed: ``managed-rocky | CHANGED => { "changed": true, "dest": "/tmp/ansible-test.txt", "mode": "0644" }``
-- Remove it when you’re done: ``ansible all -m file -a "path=/tmp/ansible-test.txt state=absent"``
+- check uptime across all managed hosts: ``ansible all -m shell -a "uptime"``
+- gather memory facts from a specific host group: ``ansible rocky_nodes -m setup -a "filter=ansible_memory_mb"``
+- push a file to all hosts, then clean it up: ``ansible all -m copy -a "content='hello from ansible\n' dest=/tmp/ansible-test.txt mode=0644"``
+- confirm the file landed: ``managed-rocky | CHANGED => { "changed": true, "dest": "/tmp/ansible-test.txt", "mode": "0644" }``
+- remove it when you’re done: ``ansible all -m file -a "path=/tmp/ansible-test.txt state=absent"``
 
 ## Inventory
 

@@ -1,6 +1,6 @@
 # Async Tasks
 
-Long running tasks --> block playbook --> :c
+- long running tasks --> block playbook --> :c
 
 ```yaml
 - name: Run a long task asynchronously

@@ -13,10 +13,10 @@
 - run cleanup in ``always``
 
 
-`ignore_errors: true` ... Continue even if task fails for Non-critical cleanup tasks    
-`failed_when` ... Custom failure condition; e.g. `failed_when: "'ERROR' in result.stderr"`    
-`changed_when` ... Custom change condition; e.g. `changed_when: "'created' in result.stdout"`    
-`any_errors_fatal: true` ... Stop all hosts if one fails    
+`ignore_errors: true` ... continue even if task fails for non-critical cleanup tasks    
+`failed_when` ... custom failure condition; e.g. `failed_when: "'ERROR' in result.stderr"`    
+`changed_when` ... custom change condition; e.g. `changed_when: "'created' in result.stdout"`    
+`any_errors_fatal: true` ... stop all hosts if one fails    
 
 ## Example
 

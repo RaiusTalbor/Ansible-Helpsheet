@@ -5,21 +5,21 @@
 ![Playbook Structure in Code](Images/PlaybookCode.png)
 
 - starts with 3 Minus ``---``
-- Playbook made of n Plays
-    - orchestrates Modul-execution (how and in which order, when, which modules)
+- playbook made of n plays
+    - orchestrates modul execution (how and in which order, when, which modules)
     - this file has to be executed: ``ansible-playbook main.yml``
-- Plays
-    - connects tasks with Managed Nodes (sometimes which user)
-- Task = command
-    - order of Tasks: order of execution
+- plays
+    - connects tasks with managed nodes (sometimes which user)
+- task = command
+    - order of tasks: order of execution
     - exactly one modul will be executed
     - specify with arguments
-- Modul
-    - Code/Binaries for execution of command
+- modul
+    - code / binaries for execution of command
     - for only one purpose
-- Main-YAML in Root-directory of project is Playbook, which has to be executed
+- main-YAML in root directory of project is playbook, which has to be executed
 
-- example for Playbook:
+- example for playbook:
 ```YAML
 ---
 - name: Start Nutanix Foundation

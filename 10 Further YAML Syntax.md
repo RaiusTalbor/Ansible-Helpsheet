@@ -105,5 +105,5 @@ ok: [managed-rocky] => (item=https) => { "msg": "https=443" }
 ok: [managed-rocky] => (item=ssh) => { "msg": "ssh=22" }
 ```
 
-- dict lookup espacially good for iterations over port-maps, service-configuration or Key/Value-structure
+- dict lookup espacially good for iterations over port-maps, service-configuration or key/value-structure
   - no convertion into lists nescessary

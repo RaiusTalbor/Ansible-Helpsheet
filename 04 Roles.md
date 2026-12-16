@@ -1,7 +1,7 @@
 # Roles
 
-- outsourced Tasks (like functions in programming languages)
-- call from Main:
+- outsourced tasks (like functions in programming languages)
+- call from main file:
 
 ```YAML
 ---
@@ -17,7 +17,7 @@
     - change_settings
 ```
 
-- includes only Tasks, no Plays (no link to Managed Nodes)
+- includes only tasks, no plays (no link to managed nodes)
 - in one role multiple tasks possible
 - has to be saved on specific place in directory because of entry point:
 - example with multiple roles:

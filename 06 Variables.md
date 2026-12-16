@@ -12,9 +12,9 @@
 ```
 
 - variables under ``vars`` like example above
-- Aufruf: ``{{ <var> }}`` 
+- usage: ``{{ <var> }}`` 
 > [!WARNING]
-> Spaces are important
+> Spaces are important!
 
 ## Var-files
 - for versioncontrol like Github (gitignore will exclude sensible data)
@@ -60,7 +60,7 @@
         - e.g.: for groups "office" and "remoteservers" var "``path``" has to be defined
         - if one var is undefined for a host --> error
     - Ansible can decide by itself which correct var file is needed --> no other usage for vars
-- both are almost the same, host only for specific Managed Nodes, Group für group of hosts
+- both are almost the same, host only for specific managed nodes, group for group of hosts
 - in a dedicated directory, subdirectories represents the host / group
   
     ```log

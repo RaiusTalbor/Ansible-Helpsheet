@@ -1,16 +1,16 @@
 # Collections
 
-- own Playbooks, Roles, Plugins or Modules
+- own playbooks, roles, plugins or modules
 - many many many for different connections / APIs / providers (u.a. Aruba, Azure, Nutanix, ...)
 - via Github possible, in general [Ansible Galaxy](https://galaxy.ansible.com/ui/)
 
-- Download required:
+- download required:
     - Ansible Documentation for other ways or commands:
     - ``ansible-galaxy collection install <collection>``
 
 - must be explicit embedded in every role (won't be inherited)
 - call with 
-    - Keyword:
+    - keyword:
         ```YAML
         ---
         - name: Start Nutanix Foundation

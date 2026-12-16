@@ -2,18 +2,18 @@
 
 [Computing for Geeks Ansible Reference Guide](https://computingforgeeks.com/ansible-vault-cheat-sheet-reference-guide/)
 
-`ansible-vault encrypt secrets.yml` ... Encrypt a file    
+`ansible-vault encrypt secrets.yml` ... encrypt a file    
 
-`ansible-vault decrypt secrets.yml` ... Decrypt a file    
+`ansible-vault decrypt secrets.yml` ... decrypt a file    
 
-`ansible-vault view secrets.yml` ... View encrypted file     
+`ansible-vault view secrets.yml` ... view encrypted file     
 
-`ansible-vault edit secrets.yml` ... Edit in-place     
+`ansible-vault edit secrets.yml` ... edit in-place     
 
-`ansible-vault rekey secrets.yml` ... Change password     
+`ansible-vault rekey secrets.yml` ... change password     
 
-`ansible-vault encrypt_string 'secret' --name 'db_pass'` ... Encrypt a single string     
+`ansible-vault encrypt_string 'secret' --name 'db_pass'` ... encrypt a single string     
 
-`ansible-playbook site.yml --ask-vault-pass` ... Run playbook with vault     
+`ansible-playbook site.yml --ask-vault-pass` ... run playbook with vault     
 
-`ansible-playbook site.yml --vault-password-file .vault_pass` ... Use password file     
+`ansible-playbook site.yml --vault-password-file .vault_pass` ... use password file     
